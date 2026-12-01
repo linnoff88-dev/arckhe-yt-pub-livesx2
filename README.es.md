@@ -13,7 +13,7 @@ sin los 35 procesos, 18 puertos y 17 copias del código.
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-yt-pub-livesx2/guia/es/**
 
 ## En 60 segundos
 

@@ -1,19 +1,21 @@
+[![arckhe-yt-pub-livesx2 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-yt-pub-livesx2/)
+
 # yt-pub-livesx2
 
-**ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 Publicador de videos no YouTube para N canais: **1 daemon, 1 banco, 1 painel, N arquivos YAML**.
-Versao 2 do [yt-pub-livesx](../yt-pub-livesx) â€” mesmo trabalho (clips de lives, imports, TikTok â†’ YouTube),
+Versao 2 do [yt-pub-livesx](../yt-pub-livesx) — mesmo trabalho (clips de lives, imports, TikTok → YouTube),
 sem os 35 processos, 18 portas e 17 copias do codigo.
 
-- **Por que refazer:** [`docs/ANALISE.md`](docs/ANALISE.md) â€” numeros do v1, achados, os outros publicadores da casa, alternativas descartadas.
-- **Como funciona:** [`docs/ARQUITETURA.md`](docs/ARQUITETURA.md) â€” fila de jobs, credenciais, migracao canal a canal, fase 2.
-- **Publicar fora do YouTube:** [`docs/PUBLICADORES.md`](docs/PUBLICADORES.md) â€” Blotato, Upload-Post, Postiz, Zernio, Ayrshare lado a lado.
-- **Ligar TikTok e Instagram:** [`docs/REDES-SOCIAIS.md`](docs/REDES-SOCIAIS.md) â€” passo a passo dos destinos via Upload-Post.
+- **Por que refazer:** [`docs/ANALISE.md`](docs/ANALISE.md) — numeros do v1, achados, os outros publicadores da casa, alternativas descartadas.
+- **Como funciona:** [`docs/ARQUITETURA.md`](docs/ARQUITETURA.md) — fila de jobs, credenciais, migracao canal a canal, fase 2.
+- **Publicar fora do YouTube:** [`docs/PUBLICADORES.md`](docs/PUBLICADORES.md) — Blotato, Upload-Post, Postiz, Zernio, Ayrshare lado a lado.
+- **Ligar TikTok e Instagram:** [`docs/REDES-SOCIAIS.md`](docs/REDES-SOCIAIS.md) — passo a passo dos destinos via Upload-Post.
 
-## ðŸ“– Guia de uso
+## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-yt-pub-livesx2/guia/**
 
 ## Em 60 segundos
 
@@ -64,9 +66,9 @@ tests/test_jobs.py     15 testes sem rede
 ## Um canal
 
 ```yaml
-# canais/lives8.yaml â€” gerado pelo importar-historico; edite a vontade, o hub recarrega sozinho
+# canais/lives8.yaml — gerado pelo importar-historico; edite a vontade, o hub recarrega sozinho
 destino_id: UCJxL11aomXJiBZga-JXylgQ
-destino_nome: ARCKHÉ Vibe
+destino_nome: Inema Vibe
 config_dir: /home/nmaldaner/projetos/yt-pub-lives8/config   # .env + credentials.enc ficam AQUI
 horarios: ["08:10", "16:10"]                                 # 1 clip da fila por horario
 privacy: public
@@ -78,7 +80,7 @@ destinos:                                                    # opcional; sem iss
     horarios: ["19:00"]
 ```
 
-Segredo global unico: `TELEGRAM_NOTIFY_BOT_TOKEN` (e senha opcional do painel) em `<raiz>/.env` â€” ver `.env.example`.
+Segredo global unico: `TELEGRAM_NOTIFY_BOT_TOKEN` (e senha opcional do painel) em `<raiz>/.env` — ver `.env.example`.
 
 ## Estado (2026-09-06)
 
@@ -87,11 +89,7 @@ Segredo global unico: `TELEGRAM_NOTIFY_BOT_TOKEN` (e senha opcional do painel) e
 - 17 canais importados, todos `ativo: false`: o v1 continua publicando ate voce migrar canal a canal
   (roteiro em `docs/ARQUITETURA.md`).
 - Multi-destino pronto e testado (28 testes): TikTok e Instagram via Upload-Post, fila e horario
-  por rede. Falta assinar o plano e autorizar as contas â€” ver `docs/REDES-SOCIAIS.md`.
+  por rede. Falta assinar o plano e autorizar as contas — ver `docs/REDES-SOCIAIS.md`.
 - Fase 2 restante (corte de lives, thumbnail, scan TikTok, alerta de erro) desenhada, nao construida.
 
 Versao: `v2.0.0` (`lib/__init__.py`). Semver `vX.XX.YY`: minor carrega o patch; so major zera.
-
----
-
-Projeto  - ARCKHÉe
