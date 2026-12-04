@@ -135,7 +135,7 @@
 <section id="oque"><div class="wrap">
 <span class="chip">What it is</span>
 <h2>ARCKHÉ's live pipeline version 2</h2>
-<p class="sub">O <a href="https://linnoff88-dev.github.io/arckhe-yt-pub-livesx2/arckhe-/">yt-pub-livesx</a> cuts livestreams into clips and reposts them to another channel. It worked so well that it grew into 17 copied instances, 35 processes, and 18 ports. V2 keeps the scripts that do the work and changes only the orchestration.</p>
+<p class="sub">O <a href="https://linnoff88-dev.github.io/arckhe-yt-pub-livesx2/">yt-pub-livesx</a> cuts livestreams into clips and reposts them to another channel. It worked so well that it grew into 17 copied instances, 35 processes, and 18 ports. V2 keeps the scripts that do the work and changes only the orchestration.</p>
 <div class="grid g3">
 <div class="card"><h3>🧩 One process for all channels</h3><p>O <code>hub.py</code> reads <code>canais/*.yaml</code> every 30 seconds, schedules a job for each time slot and runs them in order. Just edit the YAML: no restart is needed.</p></div>
 <div class="card"><h3>🔐 Credentials stay where they are</h3><p>Each channel points <code>config_dir</code> to the folder that already has OAuth. Nothing is copied, nothing is migrated. The 17 v1 channels are included without reauthentication.</p></div>

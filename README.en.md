@@ -3,7 +3,7 @@
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 YouTube video publisher for N channels: **1 daemon, 1 database, 1 dashboard, N YAML files**.
-Version 2 of [yt-pub-livesx](../yt-pub-livesx) — same job (livestream clips, imports, TikTok → YouTube),
+Version 2 of [yt-pub-livesx](https://linnoff88-dev.github.io/arckhe-yt-pub-livesx2/) — same job (livestream clips, imports, TikTok → YouTube),
 without the 35 processes, 18 ports, and 17 copies of the code.
 
 - **Why rebuild:** [`docs/ANALISE.md`](docs/ANALISE.md) — v1 numbers, findings, the other in-house publishers, discarded alternatives.

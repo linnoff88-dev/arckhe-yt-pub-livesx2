@@ -5,7 +5,7 @@
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 Publicador de videos no YouTube para N canais: **1 daemon, 1 banco, 1 painel, N arquivos YAML**.
-Versao 2 do [yt-pub-livesx](../yt-pub-livesx) — mesmo trabalho (clips de lives, imports, TikTok → YouTube),
+Versao 2 do [yt-pub-livesx](https://linnoff88-dev.github.io/arckhe-yt-pub-livesx2/) — mesmo trabalho (clips de lives, imports, TikTok → YouTube),
 sem os 35 processos, 18 portas e 17 copias do codigo.
 
 - **Por que refazer:** [`docs/ANALISE.md`](docs/ANALISE.md) — numeros do v1, achados, os outros publicadores da casa, alternativas descartadas.
