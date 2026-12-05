@@ -68,7 +68,7 @@ tests/test_jobs.py     15 testes sem rede
 ```yaml
 # canais/lives8.yaml — gerado pelo importar-historico; edite a vontade, o hub recarrega sozinho
 destino_id: UCJxL11aomXJiBZga-JXylgQ
-destino_nome: Inema Vibe
+destino_nome: ARCKHé Vibe
 config_dir: /home/nmaldaner/projetos/yt-pub-lives8/config   # .env + credentials.enc ficam AQUI
 horarios: ["08:10", "16:10"]                                 # 1 clip da fila por horario
 privacy: public
