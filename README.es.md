@@ -3,7 +3,7 @@
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 Publicador de videos en YouTube para N canales: **1 daemon, 1 base de datos, 1 panel, N archivos YAML**.
-Versión 2 de [yt-pub-livesx](https://linnoff88-dev.github.io/arckhe-yt-pub-livesx2/) — el mismo trabajo (clips de transmisiones en vivo, importaciones, TikTok → YouTube),
+Versión 2 de [yt-pub-livesx](https://linnoff88-dev.github.io/arckhe-yt-pub-livesx2/guia/) — el mismo trabajo (clips de transmisiones en vivo, importaciones, TikTok → YouTube),
 sin los 35 procesos, 18 puertos y 17 copias del código.
 
 - **Por qué rehacerlo:** [`docs/ANALISE.md`](docs/ANALISE.md) — cifras de la v1, hallazgos, los otros publicadores de la casa, alternativas descartadas.
